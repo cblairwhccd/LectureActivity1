@@ -5,8 +5,13 @@ class Program
     static void Main(string[] args)
     {
         Console.WriteLine("Hello world!");
-        Console.WriteLine("What is your name?");
-        String name = Console.ReadLine();
+        string name;
+        do
+        {
+            Console.WriteLine("What is your name?");
+            name = Console.ReadLine();
+        }
+        while (name.Length == 0);
         Console.WriteLine("Nice to meet you, " + name + ".");
     }
 }
